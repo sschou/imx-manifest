@@ -46,5 +46,5 @@
   </project>
   <project name="meta-nxp-connectivity" remote="imx" path="sources/meta-nxp-connectivity" revision="refs/tags/rel_imx_6.12.34_2.1.0" upstream="imx_matter_2025_q1-post" />
   <project name="meta-nxp-demo-experience" remote="imx-support" path="sources/meta-nxp-demo-experience" revision="refs/tags/rel_imx_6.12.34_2.1.0" upstream="walnascar-6.12.34-2.1.0" />
-  <project name="meta-custom-imx93" remote="community2" path="sources/meta-custom-imx93" revision="ca6d4adc4e866ecdd6bf2536d3306b548bcd2cbd" upstream="master" />
+  <project name="meta-custom-imx93" remote="community2" path="sources/meta-custom-imx93" revision="8eab509e516bcca64d6319b7eafc0764f6c9dd9e" upstream="master" />
 </manifest>
