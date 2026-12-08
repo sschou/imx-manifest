@@ -40,7 +40,7 @@
      <linkfile src="README.md" dest="README.md" />
   </project>
   -->
-  <project name="meta-imx" remote="community2" path="sources/meta-imx" revision="29c181ab74dd9a4e449c340ae5bee281be4128fa" upstream="walnascar-6.12.34.2.1.0">
+  <project name="meta-imx" remote="community2" path="sources/meta-imx" revision="29c181ab74dd9a4e449c340ae5bee281be4128fa" upstream="walnascar-6.12.34-2.1.0">
      <linkfile src="tools/imx-setup-release.sh" dest="imx-setup-release.sh" />
      <linkfile src="README.md" dest="README.md" />
   </project>
