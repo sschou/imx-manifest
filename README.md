@@ -1,3 +1,21 @@
+> **Fork notice**
+>
+> This is a fork of NXP's `imx-manifest`, with an additional manifest for the ATK-DLIMX93 board (`meta-custom-imx93`) based on the NXP Walnascar BSP.
+>
+> To fetch the BSP with the custom layer:
+>
+> ```sh
+> repo init -u https://github.com/sschou/imx-manifest.git \
+>     -b imx-linux-walnascar \
+>     -m imx-6.12.34-2.1.0_custom-imx93.xml
+> repo sync
+> ```
+>
+> For build and flashing instructions, see the [meta-custom-imx93 README](https://github.com/sschou/meta-custom-imx93#building).
+>
+> The original NXP documentation below is retained unchanged and describes the stock NXP BSP.
+
+
 i.MX Repo Manifest README
 =========================
 
